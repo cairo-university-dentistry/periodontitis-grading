@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Periodontitis Grading · Clinical Periodontiology II</title>
+<meta name="claude:search" content="An interactive 3D model that explains periodontitis grading A, B and C. Turn the model, tap a tooth to zoom in and watch a short narrated video with the grading criteria. Like a digital twin of a dental study maquette.">
+<meta name="description" content="Interactive 3D guide to Periodontitis Grading A, B and C (2017 classification).">
+<link rel="stylesheet" href="style.css?v=4">
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<div id="app">
+  <canvas id="scene"></canvas>
+
+  <header id="intro">
+    <div class="kicker">Clinical Periodontiology II</div>
+    <h1>Periodontitis Grading</h1>
+    <p>Three patients, all 40 years old. Same disease, different speed.<br><b>Tap a tooth</b> to see why &middot; drag to turn the model.</p>
+  </header>
+
+  <div id="tags">
+    <button class="tag" data-g="A"><span class="dot"></span><span class="tl"><b>Patient A</b><small>40 years &middot; Grade A</small></span></button>
+    <button class="tag" data-g="B"><span class="dot"></span><span class="tl"><b>Patient B</b><small>40 years &middot; Grade B</small></span></button>
+    <button class="tag" data-g="C"><span class="dot"></span><span class="tl"><b>Patient C</b><small>40 years &middot; Grade C</small></span></button>
+  </div>
+
+  <div id="tip"></div>
+  <div id="loading">Loading 3D models…</div>
+
+  <aside id="panel" aria-hidden="true">
+    <button id="back">← Back to all patients</button>
+    <div class="pill" id="pPill">GRADE A</div>
+    <h2 id="pTitle">Slow progression</h2>
+    <video id="pVideo" controls playsinline preload="metadata"></video>
+    <div class="facts">
+      <div class="fact"><span>Bone loss / age</span><b id="fRatio"></b></div>
+      <div class="fact"><span>5-year bone loss</span><b id="f5"></b></div>
+      <div class="fact"><span>Plaque vs. damage</span><b id="fPlaque"></b></div>
+      <div class="fact"><span>Smoking</span><b id="fSmoke"></b></div>
+      <div class="fact"><span>HbA1c</span><b id="fHb"></b></div>
+    </div>
+    <p class="hint">Drag to turn the model · hover a part to see its name</p>
+  </aside>
+
+  <footer id="credits">
+    <div class="course">Clinical Periodontiology II</div>
+    <div class="sup"><span>Academically supervised by</span><b>Dr. Maie Esmaiel</b></div>
+    <div class="team"><span>Prepared by</span>
+      <ul>
+        <li><i style="background:#30AD76"></i>Nawaf Fahad</li>
+        <li><i style="background:#EDB830"></i>Ghanim Hussain</li>
+        <li><i style="background:#DA384B"></i>Nasser Talal</li>
+        <li><i style="background:#3B6FD4"></i>Saad Khaled</li>
+      </ul>
+    </div>
+    <div class="ref">Grading per AAP/EFP 2017 classification</div>
+  </footer>
+</div>
+<script type="module" src="app.js?v=6"></script>
+</body>
+</html>
